@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "拖出增强版",
+    "en": "Drag Out Plus"
+  },
+  "description": {
+    "zh": "卡片出现即缓存、原生拖拽优先、就绪提示，把交付文件直接拖进微信/Word/资源管理器。",
+    "en": "Cache-first drag-out for DeepSeek Harness deliverables, with native drag priority and a ready indicator."
+  },
+  "plugins": [
+    {
+      "name": "dsh-drag-out-plus",
+      "title": {
+        "zh": "拖出增强版",
+        "en": "Drag Out Plus"
+      },
+      "description": {
+        "zh": "解决原生拖拽按钮一直显示“准备中”：卡片出现即预热、模块级缓存、双通道并行，缓存完成后显示绿点。",
+        "en": "Fixes the long “Preparing…” wait: warm on card mount, module-level cache, parallel preparation, and a green ready dot."
+      },
+      "icon": "assets/icon.png",
+      "author": "4858626",
+      "homepage": "https://github.com/4858626/dsh-drag-out-plus#readme",
+      "repository": {
+        "url": "https://github.com/4858626/dsh-drag-out-plus"
+      },
+      "metadata": {
+        "keywords": [
+          "拖出",
+          "文件拖拽",
+          "deliverables",
+          "drag-and-drop",
+          "desktop"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1795868211,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/4858626/dsh-drag-out-plus",
+            "commit": "9d90dc68287c49c95dbd77d2620ffcf62124863e"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        }
+      ]
+    }
+  ]
+}
