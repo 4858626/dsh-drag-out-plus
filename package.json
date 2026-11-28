@@ -1,0 +1,53 @@
+{
+  "name": "dsh-drag-out-plus",
+  "version": "0.3.0",
+  "description": "拖出增强版：卡片缓存预热、原生拖拽优先、HTML5 兜底，把交付文件直接拖进微信/Word/资源管理器。",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "assets/icon.png",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "docs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/4858626/dsh-drag-out-plus.git"
+  },
+  "homepage": "https://github.com/4858626/dsh-drag-out-plus#readme",
+  "bugs": {
+    "url": "https://github.com/4858626/dsh-drag-out-plus/issues"
+  },
+  "author": "DSH user",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    },
+    "manifestVersion": 1
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deliverables",
+    "drag-and-drop",
+    "desktop",
+    "拖出",
+    "文件传输"
+  ],
+  "license": "MIT"
+}
